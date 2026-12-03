@@ -77,7 +77,7 @@ Public pull requests and issues from the last 30 UTC days, refreshed daily from 
 
 ### In review
 
-- [DataLad #8013](https://github.com/datalad/datalad/pull/8013) fixes a save failure after an annexed file is renamed twice. The local save suite passed 52 tests. GitHub Actions awaits maintainer approval.
+- [DataLad #8013](https://github.com/datalad/datalad/pull/8013) fixes a save failure after an annexed file is renamed twice. The local save suite passed on Linux. See the [current GitHub checks](https://github.com/datalad/datalad/pull/8013/checks).
 - [MCP Atlassian #1764](https://github.com/sooperset/mcp-atlassian/pull/1764) — return stored Jira comment visibility in read and write responses. [GitHub checks passed](https://github.com/sooperset/mcp-atlassian/pull/1764/checks). Live Jira validation is pending.
 - [Swift #193](https://github.com/ncw/swift/issues/193) — reported an incorrect read position after seeking to EOF. An [upstream fix is open](https://github.com/ncw/swift/pull/194).
 
