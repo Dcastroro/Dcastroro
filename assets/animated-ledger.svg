@@ -125,10 +125,10 @@
       </g>
     
       <g transform="translate(0 284)">
-        <text x="78" y="-7" class="language">HTML</text>
+        <text x="78" y="-7" class="language">PLpgSQL</text>
         <text x="470" y="-7" class="percentage">1%</text>
         <rect x="78" y="4" width="392" height="12" rx="6" fill="#091522" stroke="#29475a"/>
-        <rect class="language-bar" style="--delay:220ms" x="78" y="4" width="8" height="12" rx="6" fill="#e34c26"/>
+        <rect class="language-bar" style="--delay:220ms" x="78" y="4" width="8" height="12" rx="6" fill="#336790"/>
       </g>
     
   
