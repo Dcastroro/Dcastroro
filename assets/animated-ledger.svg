@@ -112,9 +112,9 @@
     
       <g transform="translate(0 198)">
         <text x="78" y="-7" class="language">Python</text>
-        <text x="470" y="-7" class="percentage">21%</text>
+        <text x="470" y="-7" class="percentage">22%</text>
         <rect x="78" y="4" width="392" height="12" rx="6" fill="#091522" stroke="#29475a"/>
-        <rect class="language-bar" style="--delay:110ms" x="78" y="4" width="76" height="12" rx="6" fill="#3572A5"/>
+        <rect class="language-bar" style="--delay:110ms" x="78" y="4" width="79" height="12" rx="6" fill="#3572A5"/>
       </g>
     
       <g transform="translate(0 241)">
