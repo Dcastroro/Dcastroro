@@ -98,23 +98,23 @@
   
       <g transform="translate(0 112)">
         <text x="78" y="-7" class="language">JavaScript</text>
-        <text x="470" y="-7" class="percentage">45%</text>
+        <text x="470" y="-7" class="percentage">46%</text>
         <rect x="78" y="4" width="392" height="12" rx="6" fill="#091522" stroke="#29475a"/>
-        <rect class="language-bar" style="--delay:0ms" x="78" y="4" width="162" height="12" rx="6" fill="#f1e05a"/>
+        <rect class="language-bar" style="--delay:0ms" x="78" y="4" width="166" height="12" rx="6" fill="#f1e05a"/>
       </g>
     
       <g transform="translate(0 155)">
         <text x="78" y="-7" class="language">TypeScript</text>
-        <text x="470" y="-7" class="percentage">29%</text>
+        <text x="470" y="-7" class="percentage">28%</text>
         <rect x="78" y="4" width="392" height="12" rx="6" fill="#091522" stroke="#29475a"/>
-        <rect class="language-bar" style="--delay:55ms" x="78" y="4" width="104" height="12" rx="6" fill="#3178c6"/>
+        <rect class="language-bar" style="--delay:55ms" x="78" y="4" width="101" height="12" rx="6" fill="#3178c6"/>
       </g>
     
       <g transform="translate(0 198)">
         <text x="78" y="-7" class="language">Python</text>
-        <text x="470" y="-7" class="percentage">21%</text>
+        <text x="470" y="-7" class="percentage">20%</text>
         <rect x="78" y="4" width="392" height="12" rx="6" fill="#091522" stroke="#29475a"/>
-        <rect class="language-bar" style="--delay:110ms" x="78" y="4" width="76" height="12" rx="6" fill="#3572A5"/>
+        <rect class="language-bar" style="--delay:110ms" x="78" y="4" width="72" height="12" rx="6" fill="#3572A5"/>
       </g>
     
       <g transform="translate(0 241)">
